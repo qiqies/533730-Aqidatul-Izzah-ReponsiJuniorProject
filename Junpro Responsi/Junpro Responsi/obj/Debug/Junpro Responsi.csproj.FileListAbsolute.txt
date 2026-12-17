@@ -1,0 +1,7 @@
+C:\Users\kimia\Documents\qiqies\Junpro Responsi\Junpro Responsi\obj\Debug\Junpro Responsi.csproj.AssemblyReference.cache
+C:\Users\kimia\Documents\qiqies\Junpro Responsi\Junpro Responsi\obj\Debug\Responsi_Junpro.Form1.resources
+C:\Users\kimia\Documents\qiqies\Junpro Responsi\Junpro Responsi\obj\Debug\Junpro_Responsi.Properties.Resources.resources
+C:\Users\kimia\Documents\qiqies\Junpro Responsi\Junpro Responsi\obj\Debug\Junpro Responsi.csproj.GenerateResource.cache
+C:\Users\kimia\Documents\qiqies\Junpro Responsi\Junpro Responsi\obj\Debug\Junpro Responsi.csproj.CoreCompileInputs.cache
+C:\Users\kimia\Documents\qiqies\Junpro Responsi\Junpro Responsi\obj\Debug\JunproResponsi.Form1.resources
+C:\Users\kimia\Documents\qiqies\Junpro Responsi\Junpro Responsi\obj\Debug\Junpro_Responsi.Form1.resources
